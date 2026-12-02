@@ -33,7 +33,7 @@
 ## ✨ Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=luraselenehalo&show_icons=true&count_private=true&include_all_commits=true&bg_color=0b1026&title_color=c4b5fd&text_color=e2e8f0&icon_color=fde68a&border_color=262c55&border_radius=10&custom_title=Lura+Dev%27s+GitHub+stats" height="170" alt="Lura Dev's GitHub stats" />
+  <img src="assets/stats.svg" height="170" alt="Lura Dev's GitHub stats" />
   <img src="https://streak-stats.demolab.com?user=luraselenehalo&background=0B1026&border=262C55&stroke=262C55&ring=FDE68A&fire=FDE68A&currStreakNum=F5F3FF&sideNums=F5F3FF&currStreakLabel=A5B4FC&sideLabels=A5B4FC&dates=8B90C4&border_radius=10" height="170" alt="Lura Dev's GitHub streak" />
 </p>
 
